@@ -1,5 +1,15 @@
 <img src="banner.svg" width="100%" alt="Tom: building TeeMob. Game clients, automation and reverse engineering.">
 
+<div align="center">
+
+[![Follow](https://img.shields.io/github/followers/tomolom?label=Follow&style=for-the-badge&logo=github&logoColor=white&color=9384C4&labelColor=15131f)](https://github.com/tomolom)
+[![Stars](https://img.shields.io/github/stars/tomolom?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=starship&logoColor=white&color=9384C4&labelColor=15131f)](https://github.com/tomolom?tab=repositories)
+![Profile Views](https://komarev.com/ghpvc/?username=tomolom&label=Views&color=9384C4&style=for-the-badge)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=tomolom&hide_border=true&border_radius=18&background=15131f&stroke=9384C4&ring=9384C4&fire=9384C4&currStreakLabel=C9C3E6&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C9C3E6&dates=8B84A8&disable_animations=true&cache_seconds=86400)](https://git.io/streak-stats)
+
+</div>
+
 <table>
 <tr>
 <td width="50%" valign="top">
