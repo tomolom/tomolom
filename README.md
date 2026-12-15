@@ -37,11 +37,11 @@ Mobile emulation bot
 
 20 scripts in the store, from boss fights to skilling
 <br>
-Boss fights planned tick by tick: gear switches, prayers and dodges
+Combat planned move by move: gear switches and dodges
 <br>
 A combat simulator that plans fights ahead of time
 <br>
-World walker with teleports, shortcuts and boat routes
+World walker with teleports and shortcuts
 <br>
 Script runtime API in Java and the Rust desktop client that runs the emulators
 
@@ -77,11 +77,10 @@ Live reverse-engineering tools and a pipeline for each new game revision
 
 <img src="roelite.webp" width="80" alt="RoeLite">
 
-Plugins and API work for the RoeLite RuneLite client
+Plugins and API work for the RoeLite client
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
-![RuneLite](https://img.shields.io/badge/RuneLite-E97F0E?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
 
@@ -143,7 +142,6 @@ Everything in one SQLite file: no account, no cloud
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
 ![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
-![RuneLite](https://img.shields.io/badge/RuneLite-E97F0E?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
 <br>
