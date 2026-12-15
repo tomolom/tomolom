@@ -35,7 +35,7 @@ Mobile emulation bot
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
 
-20 scripts in the store, from boss fights to skilling
+20 scripts in the store, from boss fights to resource gathering
 <br>
 Combat planned move by move: gear switches and dodges
 <br>
