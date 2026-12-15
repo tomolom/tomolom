@@ -18,7 +18,7 @@ Mobile emulation bot
 </td>
 <td width="50%" valign="top">
 
-<img src="tclient.svg" width="44" align="left" alt="tClient">
+<img src="tclient.png" width="44" align="left" alt="tClient">
 
 #### tClient
 Injected client for a native desktop game
